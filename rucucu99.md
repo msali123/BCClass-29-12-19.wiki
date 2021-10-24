@@ -163,9 +163,12 @@ accounts:
 TESTING:
 ADMIN AREA:
 USER CREATION
-- Verify successful superadmin access
-- Create a new user with staff status = true and verify that this user can act as an admin.
-- Add a standard user. complete username, password and confirm password and create a new user.
+
+|Scenario|Results|
+|---|----|
+|Verify successful superadmin access|Passed|
+|Create a new user with staff status = true and verify that this user can act as an admin|Passed|
+|Add a standard user. complete username, password and confirm password and create a new user|Passed|
 
 TEACHERS
 - Add a new teacher. Complete teachers name, upload teacher picture, add a description, email and phone. Verify that all fields are mandatory. Verify that a new teacher is created.
