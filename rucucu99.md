@@ -4,8 +4,8 @@
 ### General idea: 
 This app has the intention of selling yoga courses and users should be able to find a course and complete a checkout and access their content.
 // TODO
-- project goals:
-- dev and business goals:
+- Project goals:
+- Dev and business goals:
 
 ## User Stories
 - As a user I want to:
@@ -33,13 +33,13 @@ Minimal and easy navigation design with simple straight forward checkout
 
 
 ## FRONT END PAGES
-- Home
-- About
-- All courses
-- Single course
-- Register
-- Login
-- Dashboard
+#### - Home
+#### - About
+#### - All courses
+#### - Single course
+#### - Register
+#### - Login
+#### - Dashboard
 
 ## FUNCTIONALITY SPECS
 - Manage courses, teachers, contacts and website users via admin
