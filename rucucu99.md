@@ -154,10 +154,11 @@ accounts:
 - Features left to implement
 -------------------------
 
-### TECHNOLOGIES
-- django, python, js, bootstrap
-
-
+## TECHNOLOGIES USED
+- Django
+- Python
+- JS
+- Bootstrap
 
 -------------------------
 # TESTING:
