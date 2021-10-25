@@ -1,13 +1,22 @@
 # Online Yoga Courses Website
 
 ## User Experience-UX
+
 ### General idea: 
-This app has the intention of selling yoga courses and users should be able to find a course and complete a checkout and access their content.
+- To make an app that has the features of:
+- Selling yoga online courses
+- Users should be able to find their desired courses
+- Complete a checkout and access their content.
+
+## Project goals:
+To create a online hub where user's can sign in to buy their desired best Yoga courses taught by the finest Yoga instructors on a minimul cost. 
+
 // TODO
-- Project goals:
 - Dev and business goals:
 
 ## User Stories
+
+### Case 1:
 - As a user I want to:
     - be able to register
     - be able to login
@@ -17,14 +26,15 @@ This app has the intention of selling yoga courses and users should be able to f
     - be able to complete a checkout
     - be able to see the courses that I've bought
 
+### Case 2:
 - As an admin I want to:
     - be able to create, update & delete a course
     - be able to create, update & delete  teachers
     - be able to create, update & delete contacts
 
-## DESIGN SPECS
+## Design Specifications
 ### General idea: 
-Minimal and easy navigation design with simple straight forward checkout
+The idea is of creating a minimal and easy navigation design with simple straight & forward checkout from the website for the user.
 // TODO
 - Use Flow Yoga logo for both, frontend and admin pages
 - Mobile Friendly
@@ -32,88 +42,99 @@ Minimal and easy navigation design with simple straight forward checkout
 - Easy navigation
 
 
-## FRONT END PAGES
+## Front End Pages 
 #### - Home
+Navigates to Home page of the site
 #### - About
+Takes you the About us section
 #### - All courses
+Displays all courses listed on the site
 #### - Single course
+Shows all the details of the selected course like duration, price etc..
 #### - Register
+Takes you to the Register a new user page
 #### - Login
+Login section for an existing user
 #### - Dashboard
+Dashboard page for a logged in user
 
-## FUNCTIONALITY SPECS
-- Manage courses, teachers, contacts and website users via admin
-- Display courses in app with pagination
-- Ability to publish/unpublish courses from Admin
-- About page will display all teachers dynamically
-- Individual course page should have fields listed below
-- Course page should have 3 images using lightbox
-- Lightbox should scroll through images
-- Course page should have a form to submit inquiry for that yoga course
-- Form info should go to database and notify teacher and admin with an email
-- Frontend register/login to track inquiries
-- Both unregistered and registered users can submit the inquiries form. If registered, can only submit one per course.
+## Functionality Specifications
+- **Manage courses, teachers, contacts and website users via admin.**
+- **Display courses in app with pagination.**
+- **Ability to publish/unpublish courses from Admin.**
+- **About page will display all teachers dynamically.**
+- **Individual course page should have fields listed below.**
+- **Course page should have 3 images using lightbox.**
+- **Lightbox should scroll through images.**
+- **Course page should have a form to submit inquiry for that yoga course.**
+- **Form info should go to database and notify teacher and admin with an email.**
+- **Frontend register/login to track inquiries.**
+- **Both unregistered and registered users can submit the inquiries form. If registered, can only submit one per course.**
 
 ## Course Model:
-- teacher
-- title
-- lessons
-- description
-- price
-- start_date
-- main_pic
+- ``teacher``
+- ``title``
+- ``lessons``
+- ``description``
+- ``price``
+- ``start_date``
+- ``main_pic``
 - pic_1 >> optional
 - pic_2 >> optional
 - pic_3 >> optional
-- is_published
+- ``is_published``
 
 ## Contact Model:
-- course
-- course_id
-- name
-- email
-- phone
-- message
-- contact_date
-- user_id
+- ``course``
+- ``course_id``
+- ``name``
+- ``email``
+- ``phone``
+- ``message``
+- ``contact_date``
+- ``user_id``
 
 ## Teachers Model:
-- name
-- teacher_pic
-- description
-- email
-- phone
+- ``name``
+- ``teacher_pic``
+- ``description``
+- ``email``
+- ``phone``
 
 -------------------------
 
-## ARCHITECTURE:
+## Architecture:
 
-### Main project directory: yoga_app
-- This contains all core project files and static folders.
+### Main project directory:
+``yoga_app``
+- This contains all core project files and static folders in it.
 
 ### Apps:
-accounts:
-- This deals with registration, login, logout and user dashboard functionality
+``accounts``
+- This deals with the registration, login, logout and user dashboard functionalities.
 
 ### contacts:
-- This deals with user contact information and emails functionality
+- This deals with the user contact information and emails functionalities.
 
 ### courses:
-- This deals with general courses and individual courses functionality
+- This deals with the general courses and individual courses functionalities.
 
 ### pages:
-- This deals with home and about pages functionality
+- This deals with the home and about pages functionalities.
 
 ### teachers:
-- This deals with teachers information functionality
+- This deals with the teachers information functionalities.
 
 ### templates:
-- This contains all templates organized in separate directories
-- Most page templates extend from base.html
+- This contains all the templates organized in separate directories.
+- Most page templates extend from ``base.html``.
 -------------------------
 
-## WIREFRAMES
+## Wireframes
+[]()
 // TODO ALL
+
+
 ### HOME
 - mobile
 - tablet
@@ -154,16 +175,16 @@ accounts:
 - Features left to implement
 -------------------------
 
-## TECHNOLOGIES USED
-- Django
-- Python
-- JS
-- Bootstrap
+## Technologies Used:
+- [Django](https://www.djangoproject.com/)
+- [Python](https://www.python.org/)
+- [JS](https://www.javascript.com/)
+- [Bootstrap](https://getbootstrap.com/)
 
 -------------------------
-# TESTING:
-### ADMIN AREA:
-#### USER CREATION
+# Testing:
+### Admin Section:
+#### User Account Creation
 
 |Scenario|Results|
 |---|----|
@@ -171,28 +192,28 @@ accounts:
 |Create a new user with staff status = true and verify that this user can act as an admin|Passed|
 |Add a standard user. complete username, password and confirm password and create a new user|Passed|
 
-#### TEACHERS
+#### Teachers
 |Scenario|Results|
 |---|----|
 |Add a new teacher. Complete teachers name, upload teacher picture, add a description, email and phone. Verify that all fields are mandatory. Verify that a new teacher is created|Passed|
 |Teacher deletion. Create a new teacher and create a new course for the same teacher. Delete the teacher. Verify that the course associated to the teacher is also deleted|Passed|
 |Teacher Update. Verify that the teacher details can be updated|Passed|
 
-#### COURSES
+#### Courses
 |Scenario|Results|
 |---|----|
 |Add a new course. Verify that the following fields are mandatory: Teacher, Title, Lessons, Description, Price, Start date, Main pic, Is published|Passed|
 |Add a new course. Verify that the following fields are optional:
 Pic 1, Pic 2, Pic 3.|Passed|
 
-#### CONTACTS:
+#### Contacts:
 |Scenario|Results|
 |---|----|
 |Add a new contact. Complete all mandatory fields and add a new contact.|Passed|
 |Verify that when a registered user makes an inquiry for a course then a new contact is created.|Passed|
 |Verify that when an unregistered user makes an inquiry for a course then a new contact is created.|Passed|
 
-#### FRONT END TESTING:
+#### Front End Testings:
 |Scenario|Results|
 |---|----|
 |Verify that for new users home page will display the following links: HOME, ALL COURSES, ABOUT, REGISTER AND LOGIN.|Passed|
@@ -224,7 +245,7 @@ Pic 1, Pic 2, Pic 3.|Passed|
 
 -------------------------
 
-# DEPLOYMENT
+# Deployment
 
 ## HEROKU
 //TODO >> THIS IS JUST A GUIDELINE
@@ -243,6 +264,7 @@ Key	Value	Comments
 - The website should be live and a url will be provided to access it.
 - https://yoga-app-django-m4.herokuapp.com/
 
+
 ## LOCAL
 #### Local Deployment using Git
 #### Steps on Github:
@@ -260,8 +282,8 @@ Key	Value	Comments
 -------------------------
 
 ### CREDITS
-- bootstrap template: 
+- Bootstrap template: 
 
 -------------------------
 ### MEDIA
-- images from unsplash.com
+- Images from unsplash.com
